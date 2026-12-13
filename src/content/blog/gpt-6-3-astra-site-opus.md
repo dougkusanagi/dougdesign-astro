@@ -8,7 +8,12 @@ draft: true
 scheduled: false
 meta_description: "No meu primeiro teste com o GPT-6.3 Astra, preferi a versão do Opus. Veja o que a OpenAI comparou em 855 pedidos de sites e como avaliar o seu."
 description: "No meu primeiro teste com o GPT-6.3 Astra, preferi a versão do Opus. Veja o que a OpenAI comparou em 855 pedidos de sites e como avaliar o seu."
+image: ../../assets/images/posts/gpt-6-3-astra-site-opus.jpg
 readingTime: 3 min
+featured_image:
+  prompt: "Ilustração conceitual gerada com Codex image_gen. Fotografia editorial conceitual de uma bancada de designer de sites vista de cima, com dois protótipos físicos de uma mesma página feitos de camadas de papel recortado, um retângulo largo e outro estreito de celular. Em ambos, uma mesma forma abstrata de sol laranja sobre montanhas azuis, com áreas de texto representadas apenas por linhas sem letras e uma pequena peça quadrada azul encaixada em lugares diferentes. Uma mão reposiciona uma das peças com uma pinça; sombras de papel real, madeira clara e iluminação lateral suave, composição limpa e marcante, sem dispositivos eletrônicos, sem telas, tipografia ou marcas."
+  alt: "Dois layouts de papel, um para computador e outro para celular. Uma mão usa uma pinça para posicionar o botão azul na versão menor."
+  generated_path: src/assets/images/posts/gpt-6-3-astra-site-opus.jpg
 keyword_principal: GPT-6.3 Astra
 content_type: noticia
 cluster: ia-para-programacao
