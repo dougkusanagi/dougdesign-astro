@@ -4,7 +4,7 @@ slug: gpt-6-3-astra-site-opus
 pubDate: 2026-12-13T14:58:21.173-03:00
 author: Douglas Lopes
 category: Inteligencia Artificial
-draft: true
+draft: false
 scheduled: false
 meta_description: "No meu primeiro teste com o GPT-6.3 Astra, preferi a versão do Opus. Veja o que a OpenAI comparou em 855 pedidos de sites e como avaliar o seu."
 description: "No meu primeiro teste com o GPT-6.3 Astra, preferi a versão do Opus. Veja o que a OpenAI comparou em 855 pedidos de sites e como avaliar o seu."
@@ -27,9 +27,7 @@ internal_links:
     - /12-erros-design-landing-page-conversao/
     - /css-container-queries-como-usar-responsivo/
     - /vibe-coding-riscos-ia-programacao/
-  from_needed:
-    - /12-erros-design-landing-page-conversao/
-    - /vibe-coding-riscos-ia-programacao/
+  from_needed: []
 quality_notes:
   below_word_target_reason: "Notícia com uma primeira impressão e um roteiro de comparação. O teste individual não fornece dados para um ranking de modelos."
 canibalizacao:

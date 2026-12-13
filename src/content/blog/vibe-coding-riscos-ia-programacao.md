@@ -16,7 +16,7 @@ slug: vibe-coding-riscos-ia-programacao
 scheduled: false
 updatedDate: 2026-03-13T17:25:00
 featured_image:
-  prompt: ""
+  prompt: "Capa original do acervo WordPress do Doug Design, restaurada no commit e6a3a7f1371e e mantida nesta revisão."
   alt: "Vibe coding: riscos de segurança ao aceitar código de IA sem revisão"
   generated_path: src/assets/images/posts/vibe-coding-riscos-ia-programacao.jpg
 keyword_principal: "Vibe coding: riscos de segurança ao aceitar código de IA sem revisão"
@@ -28,7 +28,11 @@ decisao_do_leitor: decidir
 fato_novo: "Vibe coding: riscos de segurança ao aceitar código de IA sem revisão"
 canonical_role: apoio
 internal_links:
-  to: []
+  to:
+    - /gpt-6-3-astra-site-opus/
+    - /briefing-design-modelo-completo-sem-retrabalho/
+    - /12-erros-design-landing-page-conversao/
+    - /ux-adaptativo-ia-interfaces-personalizadas/
   from_needed: []
 quality_notes:
   below_word_target_reason: null
@@ -89,6 +93,8 @@ Checagem em documentação oficial e revisão por pares
 - Revise logs e mensagens de erro para não expor dados sensíveis.
 
 - Faça review humano antes de produção, mesmo em mudanças pequenas.
+
+No front-end, teste também o que acontece quando o usuário muda de ideia. Ao tirar um serviço de um orçamento, o valor na tela e a mensagem enviada pelo WhatsApp precisam mudar juntos. Veja o [roteiro de comparação a partir do primeiro teste do GPT-6.3 Astra no DougDesign](/gpt-6-3-astra-site-opus/).
 
 ## Um fluxo seguro para usar IA programando
 

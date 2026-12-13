@@ -1,7 +1,7 @@
 ---
-title: "Steam Sales 2026: a próxima mega promoção já tem data (e 2027 também)"
-meta_description: "Próxima sale da Steam: Winter Sale de 17/12/2026 a 4/1/2027. A Valve já marcou também a Spring e a Summer Sale de 2027. Veja o calendário completo."
-description: "Calendário oficial das promoções da Steam: Winter Sale 2026, Spring e Summer Sale 2027, Next Fest e festivais, com dicas para não pagar caro."
+title: "Steam Sales 2026: horário da Winter Sale e calendário de 2027"
+meta_description: "A Winter Sale da Steam começa em 17/12/2026, às 15h de Brasília, e termina em 04/01/2027. Veja as datas de março e junho e qual Next Fest foi cancelado."
+description: "A Winter Sale da Steam começa em 17/12/2026, às 15h de Brasília, e termina em 04/01/2027. Veja as datas de março e junho e qual Next Fest foi cancelado."
 pubDate: 2026-05-25T02:21:05
 author: Zeca Games
 category: Games
@@ -9,8 +9,8 @@ image: ../../assets/images/posts/steam-summer-sale-2026-datas-vazadas-e-como-se-
 draft: false
 slug: steam-summer-sale-2026-datas-vazadas-e-como-se-preparar-para-as-melhores-promocoes-do-ano
 scheduled: false
-updatedDate: 2026-10-21T19:40:00-03:00
-readingTime: 6 min
+updatedDate: 2026-12-13T14:51:57-03:00
+readingTime: 4 min
 featured_image:
   prompt: "Calendário de parede com datas circuladas em vermelho ao lado de um controle de videogame genérico e um teclado sobre uma mesa de madeira, luz de fim de tarde, ilustração editorial realista, sem texto ou marcas. Gerada com o gerador de imagens do Codex CLI (image_gen); ilustração conceitual."
   alt: "Ilustração gerada por IA de um calendário de parede com datas circuladas, um controle de videogame preto e um teclado sobre uma mesa de madeira"
@@ -18,15 +18,15 @@ featured_image:
 keyword_principal: "promoções da Steam 2026"
 content_type: guia
 cluster: games
-assunto: "Calendário de promoções e festivais da Steam em 2026"
+assunto: "Calendário de promoções e festivais da Steam em 2026 e 2027"
 intencao_busca: "saber quando são as promoções da Steam em 2026, quais já passaram e quando vem a próxima"
 decisao_do_leitor: "decidir se espera a próxima promoção ou compra agora"
-fato_novo: "Em 21/10/2026 o Steamworks lista Winter Sale 2026 (17/12 a 4/1/2027), Spring Sale 2027 (18 a 25/3) e Summer Sale 2027 (24/6 a 8/7); Autumn Sale 2027 sem data."
+fato_novo: "A Valve confirma início e fim da Winter Sale às 15h de Brasília, cancela o Steam Vem Aí de fevereiro e mantém o de junho de 2027."
 canonical_role: apoio
 internal_links:
   to:
     - /ps-plus-vs-xbox-game-pass-2026-qual-assinatura-vale-mais/
-    - /lancamentos-games-outubro-2026-datas-plataformas/
+    - /como-funciona-o-novo-compartilhamento-de-biblioteca-steam-familias-em-2026-guia-completo-de-configuracao/
     - /ace-combat-8-requisitos-pc-preco-edicoes/
     - /phantom-blade-zero-requisitos-pc-preco-edicoes/
     - /star-wars-galactic-racer-requisitos-pc-preco-edicoes/
@@ -37,48 +37,62 @@ canibalizacao:
   status: revisado
   resumo: "Reescrito em 08/10/2026: o post tratava de datas 'vazadas' da Summer Sale, que já passou; agora cobre o calendário do ano. Consulta com impressões: 'steam sales 2026'."
 fontes_oficiais:
-  - https://partner.steamgames.com/doc/marketing/upcoming_events
+  - https://partner.steamgames.com/doc/marketing/upcoming_events?l=brazilian
+  - https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=brazilian
+  - https://partner.steamgames.com/doc/marketing/wishlist?l=brazilian
+  - https://help.steampowered.com/pt-br/faqs/view/054C-3167-DD7F-49D4
   - https://store.steampowered.com
 ---
 
-**A próxima grande promoção da Steam é a Winter Sale, de 17 de dezembro de 2026 a 4 de janeiro de 2027.** E quem já pensa no ano que vem pode anotar: a Valve marcou a **Spring Sale 2027 de 18 a 25 de março** e a **Summer Sale 2027 de 24 de junho a 8 de julho**. As datas estão na agenda oficial que a Valve publica para desenvolvedores no Steamworks, conferida em 21/10/2026.
+A **Winter Sale 2026 da Steam começa em 17 de dezembro, às 15h, e termina em 4 de janeiro de 2027, às 15h**, pelo horário de Brasília. Na loja brasileira, procure por **Promoção de Fim de Ano**. A [Valve confirmou os dois horários no Steamworks](https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=brazilian).
 
-Até lá, o que está rolando é o **Steam Next Fest de outubro (19 a 26/10)**, com demos grátis, e na sequência vem o **Steam Scream V**, o festival de terror (26/10 a 2/11).
+Se você quer comprar um jogo de presente, não precisa decidir até o Natal. O que importa é a data de término da oferta daquele jogo: confira o contador na [loja da Steam](https://store.steampowered.com) antes de fechar a compra.
 
-## Quando é a próxima sale da Steam?
+## Quando é a próxima promoção da Steam?
 
-| Promoção | Datas | Situação em 21/10/2026 |
-| --- | --- | --- |
-| Spring Sale 2026 | 19 a 26 de março | Já passou |
-| Summer Sale 2026 | 25 de junho a 9 de julho | Já passou |
-| Autumn Sale 2026 | 1 a 8 de outubro | Já passou |
-| **Winter Sale 2026** | **17 de dezembro de 2026 a 4 de janeiro de 2027** | **Próxima** |
-| Spring Sale 2027 | 18 a 25 de março de 2027 | Data oficial |
-| Summer Sale 2027 | 24 de junho a 8 de julho de 2027 | Data oficial |
-| Autumn Sale 2027 | Ainda sem data | A Valve marca como "TBD" |
+Depois da Winter Sale, as duas grandes promoções com data confirmada são as de **março e junho de 2027**. O nome em inglês pode confundir quem acompanha o calendário no Brasil: a *Spring Sale* acontece no nosso outono, e a *Summer Sale* chega aqui no inverno.
 
-As promoções da Steam costumam começar e terminar às 10h do horário do Pacífico, que corresponde a 14h ou 15h em Brasília, conforme o horário de verão nos EUA. Na Autumn Sale de 2026, o fim foi às 14h de Brasília. Confira o contador na loja no dia.
+| Promoção na Steam | Datas |
+| --- | --- |
+| **Winter Sale 2026** (Fim de Ano) | 17/12/2026 a 04/01/2027 |
+| **Spring Sale 2027** (Outono) | 18 a 25 de março de 2027 |
+| **Summer Sale 2027** (Férias) | 24 de junho a 8 de julho de 2027 |
+| **Autumn Sale 2027** (Primavera) | A Valve ainda não definiu a data |
 
-As datas de 2026 que já passaram (Spring e Summer) não aparecem mais no Steamworks; elas vêm de reportagens que citaram o anúncio da Valve (PCWorld e FullCleared). As demais estão na página oficial.
+Fonte: calendário da Valve [em português](https://partner.steamgames.com/doc/marketing/upcoming_events?l=brazilian) e [em inglês](https://partner.steamgames.com/doc/marketing/upcoming_events). As três primeiras grandes promoções de 2026 já passaram: a de março, a de junho e julho e a de outubro.
 
-## Next Fest e festivais até o fim de 2026
+## Vale esperar a Winter Sale ou comprar agora?
 
-- **Steam Next Fest:** 19 a 26 de outubro. É a semana de demos grátis de jogos que ainda vão sair. Dá para testar antes de pôr na lista de desejos.
-- **Steam Scream V:** 26 de outubro a 2 de novembro, só jogos de terror.
-- **Auto-Battler RPG Fest:** 16 a 23 de novembro.
+Antes de esperar pelo dia 17, abra a página do jogo. Se ele já está em oferta, veja quanto custa **a edição que você quer**, quando o desconto acaba e se o pacote inclui extras que você realmente usaria. Não há garantia de que a oferta se repita na Winter Sale.
 
-Festival temático não é a mesma coisa que uma grande sale: há descontos, mas só em parte dos jogos do gênero, e a Valve não define um desconto mínimo.
+A Valve permite que jogos lançados **pelo menos 30 dias antes** da promoção sazonal participem com desconto. Isso não obriga a distribuidora a dar desconto. Um lançamento de dezembro, por exemplo, fica fora dessa janela para a Winter Sale de 2026.
 
-## O calendário de 2027 que a Valve já liberou
+Se alguém da sua casa já comprou o jogo, confira se ele aparece na biblioteca da família. Se vocês vão jogar em horários diferentes, talvez nem precisem da segunda cópia. Veja [como compartilhar jogos pelo Steam Famílias](/como-funciona-o-novo-compartilhamento-de-biblioteca-steam-familias-em-2026-guia-completo-de-configuracao/) e quando é preciso comprar outra licença.
 
-Além das duas grandes promoções, o Steamworks lista o **Next Fest de fevereiro (22/2 a 1/3/2027)** e o **de junho (14 a 21/6/2027)**, e uma série de festivais temáticos:
+## Por que a Steam não avisou que o jogo entrou em promoção?
+
+Colocar um jogo na lista de desejos ajuda, mas o alerta não chega para qualquer desconto. As [regras da Valve para notificações](https://partner.steamgames.com/doc/marketing/wishlist?l=brazilian) exigem três condições:
+
+- desconto de **20% ou mais**;
+- oferta válida por **pelo menos oito horas**;
+- desconto também no **pacote mais barato** que inclui o jogo.
+
+Por exemplo: se a edição Deluxe cair de R$ 200 para R$ 100 e a edição básica continuar a preço cheio, o desconto de 50% na Deluxe não dispara o alerta. Se você quer uma edição específica, confira o preço dela na loja.
+
+## Quando será o próximo Steam Next Fest?
+
+A Valve **cancelou a edição de 22 de fevereiro a 1º de março de 2027**. A próxima edição confirmada do Steam Vem Aí, nome brasileiro do Next Fest, está marcada para **14 a 21 de junho de 2027**. É uma semana para testar demos de jogos que ainda não saíram. O evento termina três dias antes da Summer Sale.
+
+## Festivais temáticos da Steam em 2027
+
+Nessas datas, a loja dá destaque a um gênero ou tema. Também podem aparecer jogos gratuitos e demonstrações. Se você quer jogar em dupla no mesmo sofá, por exemplo, anote **8 a 15 de fevereiro**: o Festival do Cooperativo Local continua marcado, mesmo com o cancelamento do Next Fest daquele mês.
 
 | Festival | Datas em 2027 |
 | --- | --- |
 | Desktop Companion Fest | 14 a 18 de janeiro |
 | Shop Keeper Fest | 25 de janeiro a 1º de fevereiro |
 | Sheep Fest | 4 a 8 de fevereiro |
-| Couch Co-Op Fest | 8 a 15 de fevereiro |
+| Cooperativo Local (Couch Co-Op Fest) | 8 a 15 de fevereiro |
 | Rhythm Fest | 8 a 15 de março |
 | Dinos vs. Robots Fest | 29 de março a 5 de abril |
 | Racing Fest | 12 a 19 de abril |
@@ -87,40 +101,13 @@ Além das duas grandes promoções, o Steamworks lista o **Next Fest de fevereir
 | Real-Time Strategy Fest | 10 a 17 de maio |
 | Mountaineering Fest | 31 de maio a 3 de junho |
 
-A tabela do Steamworks agrupa os festivais por ano sem repetir o ano em cada linha; a leitura acima segue os cabeçalhos "2026 Fests" e "2027 Fests" da própria página.
+## A Steam teve Black Friday em 2026?
 
-## Vale esperar a Winter Sale ou comprar agora?
+A Valve não organizou um festival próprio de Black Friday. De **26 a 30 de novembro**, reuniu as ofertas das distribuidoras na página de Descontos e eventos. A Winter Sale é uma promoção sazonal à parte.
 
-Depende de quanto falta e de quanto o jogo já caiu:
+## O que conferir antes de comprar
 
-- **Faltam menos de dois meses.** Se o jogo não tem pressa, esperar a Winter Sale custa pouco: é a última grande promoção do ano e já tem data.
-- **Lançamento recente.** Não há garantia de que um jogo lançado em outubro ou novembro entre na Winter Sale, nem de quanto será o corte. Se você quer jogar já, compare com uma assinatura, como mostramos em [PS Plus vs Game Pass](/ps-plus-vs-xbox-game-pass-2026-qual-assinatura-vale-mais/).
-- **Já teve desconto maior.** Sites como o SteamDB mostram o menor preço histórico. Um "-50%" não é bom negócio se o jogo já chegou a "-75%".
+- **Requisitos do PC.** Consulte as configurações de [Ace Combat 8](/ace-combat-8-requisitos-pc-preco-edicoes/), [Phantom Blade Zero](/phantom-blade-zero-requisitos-pc-preco-edicoes/) e [Star Wars: Galactic Racer](/star-wars-galactic-racer-requisitos-pc-preco-edicoes/) se estiverem na sua lista.
+- **Compra ou assinatura.** Se você também joga em console, veja o [comparativo entre PS Plus e Game Pass](/ps-plus-vs-xbox-game-pass-2026-qual-assinatura-vale-mais/) antes de pagar de novo por um jogo que já está no seu plano.
 
-## Como se preparar para não pagar caro
-
-1. **Monte a lista de desejos agora.** A Steam avisa por e-mail e no app quando um item da lista entra em promoção.
-2. **Teste demos no Next Fest.** É o jeito mais barato de descobrir se um jogo vale a compra antes do lançamento.
-3. **Confira se o PC roda.** Antes de aproveitar o desconto, veja os requisitos. Temos guias de [Ace Combat 8](/ace-combat-8-requisitos-pc-preco-edicoes/), [Phantom Blade Zero](/phantom-blade-zero-requisitos-pc-preco-edicoes/) e [Star Wars: Galactic Racer](/star-wars-galactic-racer-requisitos-pc-preco-edicoes/).
-4. **Defina um teto.** Priorize o que você joga nos próximos três meses; a próxima sale já tem data.
-5. **Preço em reais.** A Steam Brasil cobra em R$, com preço regional; o valor não muda com o dólar do dia.
-
-Para ver o que sai antes do fim do ano, confira os [lançamentos de outubro de 2026](/lancamentos-games-outubro-2026-datas-plataformas/).
-
-## Perguntas rápidas
-
-**Tem Black Friday na Steam?** A agenda oficial da Valve não lista um evento chamado Black Friday em 2026. Em novembro, o único evento listado é o Auto-Battler RPG Fest (16 a 23/11). Editoras podem dar descontos individuais nesse período, mas não há uma promoção geral da Steam marcada.
-
-**A Winter Sale termina no Natal?** Não. Pelo Steamworks, vai até 4 de janeiro de 2027.
-
-**As datas podem mudar?** Podem, se a Valve atualizar o calendário. Confira a [loja da Steam](https://store.steampowered.com) perto do evento.
-
-## O que não foi verificado
-
-Não conferimos descontos de jogos específicos, que só aparecem quando cada promoção começa, nem o horário exato de início da Winter Sale em Brasília.
-
-## Fontes
-
-- [Steamworks: eventos e promoções futuras](https://partner.steamgames.com/doc/marketing/upcoming_events), lido em 21/10/2026
-- [PCWorld: datas da Steam no primeiro semestre de 2026](https://www.pcworld.com/article/2866013/steam-posts-sale-dates-for-the-first-half-of-2026.html)
-- [FullCleared: agenda de eventos da Steam em 2026](https://fullcleared.com/news/steam-shares-full-events-schedule-for-2026/)
+**Atualização de 13 de dezembro de 2026:** a versão anterior indicava o Next Fest de fevereiro como confirmado. A [agenda oficial do Steamworks](https://partner.steamgames.com/doc/marketing/upcoming_events?l=brazilian) agora informa o cancelamento. Conferimos as datas e os horários da Winter Sale, não descontos de jogos específicos.
