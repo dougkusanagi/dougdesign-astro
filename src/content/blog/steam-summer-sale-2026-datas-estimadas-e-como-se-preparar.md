@@ -10,7 +10,7 @@ pubDate: 2026-06-17
 author: Zeca Games
 category: Games
 image: ../../assets/images/posts/steam-summer-sale-2026-datas-estimadas-e-como-se-preparar.jpg
-draft: false
+draft: true
 readingTime: 3 min
 slug: steam-summer-sale-2026-datas-estimadas-e-como-se-preparar
 scheduled: false
