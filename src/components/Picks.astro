@@ -6,8 +6,16 @@ import SectionHeading from './SectionHeading.astro';
 // Curadoria editorial: a ordem abaixo é a ordem de exibição.
 const PICK_IDS = ['design-system-figma-avancado', 'codigo-limpo-typescript-2026', 'revolucao-npus-laptops-hibridos'];
 
+const WINTER_SALE_SLUG = 'steam-summer-sale-2026-datas-vazadas-e-como-se-preparar-para-as-melhores-promocoes-do-ano';
+// Astro gera esta seção no build; refazer o deploy após o fim da promoção.
+const WINTER_SALE_END = Date.parse('2027-01-04T15:00:00-03:00');
+
 const posts = await getPublishedPosts();
-const picks = PICK_IDS.map((id) => posts.find((post) => post.id === id || getPostSlug(post) === id)).filter(
+const seasonalPick = Date.now() < WINTER_SALE_END
+  ? posts.find((post) => getPostSlug(post) === WINTER_SALE_SLUG)
+  : undefined;
+const pickIds = seasonalPick ? [WINTER_SALE_SLUG, ...PICK_IDS.slice(0, 2)] : PICK_IDS;
+const picks = pickIds.map((id) => posts.find((post) => post.id === id || getPostSlug(post) === id)).filter(
   (post): post is NonNullable<typeof post> => Boolean(post),
 );
 ---
