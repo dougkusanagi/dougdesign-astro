@@ -1,7 +1,7 @@
 ---
 title: "Steam Sales 2026: horário da Winter Sale e calendário de 2027"
-meta_description: "A Winter Sale da Steam começa em 17/12/2026, às 15h de Brasília, e termina em 04/01/2027. Veja as datas de março e junho e qual Next Fest foi cancelado."
-description: "A Winter Sale da Steam começa em 17/12/2026, às 15h de Brasília, e termina em 04/01/2027. Veja as datas de março e junho e qual Next Fest foi cancelado."
+meta_description: "A Winter Sale da Steam vai de 17/12/2026 a 04/01/2027, às 15h de Brasília. Confira a oferta do seu jogo e as próximas datas de 2027."
+description: "A Winter Sale da Steam vai de 17/12/2026 a 04/01/2027, às 15h de Brasília. Confira a oferta do seu jogo e as próximas datas de 2027."
 pubDate: 2026-05-25T02:21:05
 author: Zeca Games
 category: Games
@@ -9,7 +9,7 @@ image: ../../assets/images/posts/steam-summer-sale-2026-datas-vazadas-e-como-se-
 draft: false
 slug: steam-summer-sale-2026-datas-vazadas-e-como-se-preparar-para-as-melhores-promocoes-do-ano
 scheduled: false
-updatedDate: 2026-12-13T14:51:57-03:00
+updatedDate: 2026-12-18T16:18:54-03:00
 readingTime: 4 min
 featured_image:
   prompt: "Calendário de parede com datas circuladas em vermelho ao lado de um controle de videogame genérico e um teclado sobre uma mesa de madeira, luz de fim de tarde, ilustração editorial realista, sem texto ou marcas. Gerada com o gerador de imagens do Codex CLI (image_gen); ilustração conceitual."
@@ -20,7 +20,7 @@ content_type: guia
 cluster: games
 assunto: "Calendário de promoções e festivais da Steam em 2026 e 2027"
 intencao_busca: "saber quando são as promoções da Steam em 2026, quais já passaram e quando vem a próxima"
-decisao_do_leitor: "decidir se espera a próxima promoção ou compra agora"
+decisao_do_leitor: "conferir a oferta da edição que quer e decidir se vale comprar agora"
 fato_novo: "A Valve confirma início e fim da Winter Sale às 15h de Brasília, cancela o Steam Vem Aí de fevereiro e mantém o de junho de 2027."
 canonical_role: apoio
 internal_links:
@@ -44,7 +44,7 @@ fontes_oficiais:
   - https://store.steampowered.com
 ---
 
-A **Winter Sale 2026 da Steam começa em 17 de dezembro, às 15h, e termina em 4 de janeiro de 2027, às 15h**, pelo horário de Brasília. Na loja brasileira, procure por **Promoção de Fim de Ano**. A [Valve confirmou os dois horários no Steamworks](https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=brazilian).
+A **Promoção de Fim de Ano da Steam (Winter Sale 2026)** vai de **17 de dezembro de 2026 a 4 de janeiro de 2027**, com início e fim às **15h de Brasília**. A [Valve confirmou as datas e os horários no Steamworks](https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=brazilian).
 
 Se você quer comprar um jogo de presente, não precisa decidir até o Natal. O que importa é a data de término da oferta daquele jogo: confira o contador na [loja da Steam](https://store.steampowered.com) antes de fechar a compra.
 
@@ -61,11 +61,11 @@ Depois da Winter Sale, as duas grandes promoções com data confirmada são as d
 
 Fonte: calendário da Valve [em português](https://partner.steamgames.com/doc/marketing/upcoming_events?l=brazilian) e [em inglês](https://partner.steamgames.com/doc/marketing/upcoming_events). As três primeiras grandes promoções de 2026 já passaram: a de março, a de junho e julho e a de outubro.
 
-## Vale esperar a Winter Sale ou comprar agora?
+## Como conferir o desconto na Steam
 
-Antes de esperar pelo dia 17, abra a página do jogo. Se ele já está em oferta, veja quanto custa **a edição que você quer**, quando o desconto acaba e se o pacote inclui extras que você realmente usaria. Não há garantia de que a oferta se repita na Winter Sale.
+Na página do jogo, compare **o preço final da edição que você quer**, não só a porcentagem do desconto. A Deluxe pode estar com o maior desconto e ainda sair mais cara que a edição básica. Só compensa pagar a diferença se você for usar os extras.
 
-A Valve permite que jogos lançados **pelo menos 30 dias antes** da promoção sazonal participem com desconto. Isso não obriga a distribuidora a dar desconto. Um lançamento de dezembro, por exemplo, fica fora dessa janela para a Winter Sale de 2026.
+Confira o prazo ao lado do preço da edição escolhida. Se ela estiver a preço cheio, não conte com um desconto novo antes do fim da promoção.
 
 Se alguém da sua casa já comprou o jogo, confira se ele aparece na biblioteca da família. Se vocês vão jogar em horários diferentes, talvez nem precisem da segunda cópia. Veja [como compartilhar jogos pelo Steam Famílias](/como-funciona-o-novo-compartilhamento-de-biblioteca-steam-familias-em-2026-guia-completo-de-configuracao/) e quando é preciso comprar outra licença.
 
