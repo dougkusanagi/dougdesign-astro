@@ -12,7 +12,7 @@ slug: switch-2-vs-switch-1-vale-o-upgrade-em-maio
 scheduled: false
 updatedDate: 2026-12-23T16:53:10-03:00
 featured_image:
-  prompt: ""
+  prompt: "Capa legada reutilizada do acervo Astro; prompt original e procedência anterior à importação não registrados."
   alt: "Imagem ilustrativa do comparativo entre Nintendo Switch e Switch 2"
   generated_path: src/assets/images/posts/switch-2-vs-switch-1-vale-o-upgrade-em-maio.jpg
 keyword_principal: "Switch 2 vs Switch 1"
