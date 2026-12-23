@@ -1,81 +1,91 @@
 ---
-title: "Switch 2 vs Switch 1: vale o upgrade em maio?"
-meta_description: Analise se vale a pena vender seu Switch 1 agora ou esperar
-  pelo lancamento do Switch 2 no Brasil, considerando a falta de informacoes
-  oficiais e...
-description: Analise se vale a pena vender seu Switch 1 agora ou esperar pelo
-  lancamento do Switch 2 no Brasil, considerando a falta de informacoes oficiais
-  e...
+title: "Switch 2 vs Switch 1: vale a pena trocar o console?"
+meta_description: "Compare o Switch original com o Switch 2: tela, armazenamento, jogos, acessórios e o custo real da troca no Brasil."
+description: "Veja o que muda para quem tem o Switch original com tela LCD e descubra se o upgrade compensa no seu orçamento."
 pubDate: 2026-05-04T01:23:28
 author: Guto Tech
 category: Tecnologia
 image: ../../assets/images/posts/switch-2-vs-switch-1-vale-o-upgrade-em-maio.jpg
 draft: false
-readingTime: 4 min
+readingTime: 5 min
 slug: switch-2-vs-switch-1-vale-o-upgrade-em-maio
 scheduled: false
-updatedDate: 2026-05-04T01:23:28
+updatedDate: 2026-12-23T16:53:10-03:00
 featured_image:
   prompt: ""
-  alt: "Switch 2 vs Switch 1: vale o upgrade em maio?"
+  alt: "Imagem ilustrativa do comparativo entre Nintendo Switch e Switch 2"
   generated_path: src/assets/images/posts/switch-2-vs-switch-1-vale-o-upgrade-em-maio.jpg
-keyword_principal: "Switch 2 vs Switch 1: vale o upgrade em maio?"
+keyword_principal: "Switch 2 vs Switch 1"
 content_type: guia
 cluster: switch-2
-assunto: "Switch 2 vs Switch 1: vale o upgrade em maio?"
-intencao_busca: "Switch 2 vs Switch 1: vale o upgrade em maio?"
+assunto: "Comparativo de upgrade do Switch original para o Switch 2"
+intencao_busca: "Decidir se vale trocar o Nintendo Switch original com tela LCD pelo Switch 2"
 decisao_do_leitor: decidir
-fato_novo: "Switch 2 vs Switch 1: vale o upgrade em maio?"
+fato_novo: "Correção de 23/12/2026: o Switch 2 foi lançado em 2025; o guia agora compara os consoles com especificações oficiais e critérios de custo da migração."
 canonical_role: apoio
 internal_links:
-  to: []
+  to:
+    - /switch-2-vale-para-quem-ja-tem-switch-oled/
+    - /nintendo-switch-2-retrocompatibilidade-confirmada-suporte-total/
+    - /nintendo-switch-2-preco-especificacoes-lancamento/
   from_needed: []
 quality_notes:
   below_word_target_reason: null
 canibalizacao:
-  status: legado-importado
-  resumo: Conteudo importado para a stack Astro; revisar antes de republicar ou
-    expandir.
+  status: revisado
+  resumo: "Foco no dono do Switch original LCD e no custo líquido da troca. O guia de OLED cobre um perfil diferente; ficha técnica e retrocompatibilidade detalhadas permanecem em URLs próprias."
 fontes_oficiais:
-  - https://www.digitalfoundry.net](https://www.digitalfoundry.net
+  - https://www.nintendo.com/us/whatsnew/power-up-your-play-with-nintendo-switch-2-and-mario-kart-world-launching-today/
+  - https://www.nintendo.com/pt-br/gaming-systems/switch/tech-specs/
+  - https://www.nintendo.com/pt-br/gaming-systems/switch-2/tech-specs/
+  - https://pt-americas-support.nintendo.com/app/answers/detail/p/1095/c/898/a_id/69931
+  - https://www.nintendo.com/pt-br/gaming-systems/switch-2/featured-games/switch-2-edition/
 ---
 
-## Resumo rapido
+**Vale a pena trocar o Switch 1 pelo Switch 2 se você sente falta de jogos exclusivos da nova geração, de uma tela maior no portátil ou de mais espaço interno.** Se ainda se diverte com os jogos do Switch original e não tem pressa de comprar títulos novos, manter o console antigo pode ser a escolha mais econômica.
 
-**Com a falta de informacoes OFICIAIS sobre o Nintendo Switch 2, e impossivel cravar se o upgrade vale a pena em maio. Rumores apontam melhorias, mas o jogador brasileiro deve esperar por dados concretos antes de vender o Switch 1.**
+O Switch 2 foi lançado em 5 de junho de 2025, conforme o [comunicado oficial da Nintendo](https://www.nintendo.com/us/whatsnew/power-up-your-play-with-nintendo-switch-2-and-mario-kart-world-launching-today/). A versão original deste artigo, publicada em maio de 2026, tratava o console como um produto não anunciado. Essa informação era incorreta; a comparação abaixo foi refeita em 23/12/2026 com documentação oficial, sem testes próprios ou levantamento de preços de lojas.
 
-## Por que isso importa
+## Switch 1 vs Switch 2: o que muda na prática
 
-A ansiedade pelo Switch 2 e grande, e muitos ja consideram vender o Switch original para financiar o novo. Porem, tomar essa decisao sem fatos pode levar a desvalorizacao precoce do console atual ou a uma compra as cegas. No mercado brasileiro, onde os precos sao mais elevados e a oferta pode ser limitada, uma escolha precipitada tem impacto direto no bolso do consumidor. Ninguem quer trocar o certo pelo duvidoso, ainda mais em um cenario de incertezas.
+Aqui, Switch 1 significa o modelo convencional com tela LCD de 6,2 polegadas. O [comparativo para quem já tem o Switch OLED](/switch-2-vale-para-quem-ja-tem-switch-oled/) trata de uma decisão diferente.
 
-## O que aconteceu
+| Característica | Switch original LCD | Switch 2 |
+| --- | --- | --- |
+| Tela | LCD, 6,2 polegadas, 720p | LCD, 7,9 polegadas, 1080p, HDR10 e VRR até 120 Hz |
+| Armazenamento interno | 32 GB | 256 GB |
+| Expansão para jogos | microSDHC ou microSDXC | microSD Express |
+| Saída para TV | Até 1080p | Até 4K a 60 fps, ou 120 fps em resoluções compatíveis |
+| Controles | Joy-Con | Joy-Con 2 com modo mouse em jogos compatíveis |
 
-O Nintendo Switch original continua no mercado, com uma base solida de jogos e milhoes de usuarios. Enquanto isso, o sucessor e alvo de intensa especulacao. Fontes como a Digital Foundry, renomadas por sua analise tecnica de hardware e games, mencionaram testes de "Switch 2 Handheld Boost". Isso sugere que a Nintendo esta, de fato, trabalhando em um console com foco em performance portatil aprimorada. Contudo, e crucial ressaltar que essas mencoes sao tecnicas e nao constituem um anuncio oficial da Nintendo sobre o produto em si, suas especificacoes ou data de lancamento.
+Fontes: fichas oficiais do [Switch original](https://www.nintendo.com/pt-br/gaming-systems/switch/tech-specs/) e do [Switch 2](https://www.nintendo.com/pt-br/gaming-systems/switch-2/tech-specs/). As resoluções e taxas máximas dependem do jogo e da tela; não significam que cada título rode nessas condições. Parte do espaço interno dos dois aparelhos é reservada ao sistema.
 
-## O que e oficial
+A diferença de armazenamento é especialmente interessante para quem compra jogos digitais e precisa escolher o que apagar quando baixa outro. No portátil, a tela maior e com mais resolução é uma mudança concreta em relação ao LCD original. Quem joga principalmente na TV, por sua vez, deve considerar se a televisão e os títulos que utiliza aproveitam os novos recursos.
 
-**Nao ha NADA de oficial sobre o Nintendo Switch 2 ate maio de 2026.** A Nintendo nao confirmou o nome "Switch 2", suas especificacoes tecnicas (CPU, GPU, RAM, tela), sua data de lancamento, preco ou quais jogos serao exclusivos ou terao melhorias significativas. Qualquer informacao circulando e baseada em rumores, vazamentos ou analises de patentes, sem endosso da empresa.
+Não trate esses números como garantia de autonomia maior ou de que todos os jogos antigos terão gráficos melhores.
 
-## O que ainda falta confirmar
+## Vou precisar comprar meus jogos e acessórios de novo?
 
-Absolutamente tudo. Desde o nome oficial ate o hardware exato. Nao sabemos se havera recursos exclusivos, como um suposto "Frame-Gen" ou novas funcionalidades para os Joy-Cons. Essas informacoes seriam cruciais para entender o custo-beneficio de um upgrade, especialmente se considerarmos a evolucao de acessorios, como ja discutimos sobre o [Joy-Con 2 mouse no Switch 2](https://blog.dougdesign.com.br/joy-con-2-mouse-switch-2-quando-faz-diferenca/). A retrocompatibilidade e outro ponto vital para quem pensa em vender o console atual, e ainda nao temos confirmacao oficial sobre como ela funcionara para todos os titulos. Para mais detalhes sobre o que esperar e as incertezas, veja nosso guia completo sobre [Nintendo Switch 2: jogos, recursos e duvidas para o Brasil](https://blog.dougdesign.com.br/nintendo-switch-2-jogos-recursos-duvidas-brasil/).
+Não necessariamente. A Nintendo confirma que o Switch 2 aceita jogos físicos e digitais compatíveis do Switch original, mas há títulos com limitações ou incompatíveis. Alguns jogos também receberam melhorias gratuitas ou pagas. Possuir o original não garante acesso às melhorias de uma edição paga; consulte a [explicação oficial sobre Switch 2 Edition](https://www.nintendo.com/pt-br/gaming-systems/switch-2/featured-games/switch-2-edition/) para separar a licença do jogo do pacote de melhoria.
 
-## O que muda para o jogador brasileiro
+Segundo o [suporte da Nintendo](https://pt-americas-support.nintendo.com/app/answers/detail/p/1095/c/898/a_id/69931), os Joy-Con antigos podem se conectar sem fio ao Switch 2, mas não encaixam nele e precisam de outra forma de recarga. Já o dock antigo não é compatível com o console novo. Seu cartão microSD convencional também não serve como expansão de armazenamento para jogos no Switch 2: para isso, use microSD Express.
 
-Para o jogador brasileiro, a espera e a cautela sao ainda mais importantes. A desvalorizacao do Switch 1 pode ser acentuada com o lancamento do sucessor, mas vender agora sem saber o que vem por ai e arriscado. Precos, impostos e disponibilidade no Brasil sao incertos e, historicamente, levam a valores mais altos e a atrasos. A compatibilidade de acessorios e jogos digitais (como os [Virtual Game Cards](https://blog.dougdesign.com.br/nintendo-virtual-game-cards-switch-2-como-funciona-emprestar-jogos-digitais/)) tambem precisa ser confirmada para evitar gastos desnecessarios ou a perda de sua biblioteca atual.
+Confira as exceções no nosso [guia de retrocompatibilidade](/nintendo-switch-2-retrocompatibilidade-confirmada-suporte-total/). Antes de vender o console antigo, verifique o acesso à conta, os jogos, os controles e os dados salvos que você pretende levar para o sucessor.
 
-## Minha leitura
+## Como saber se a troca cabe no orçamento no Brasil
 
-Minha recomendacao e clara: nao venda seu Switch 1 em maio esperando um Switch 2 que pode nao chegar com as informacoes que voce precisa para uma decisao racional. A Digital Foundry aponta para testes de "Handheld Boost", o que sugere um foco em performance portatil, mas isso nao e suficiente para justificar um upgrade agora ou uma venda antecipada do seu console atual. A Nintendo tem um historico de manter seus lancamentos em segredo ate o ultimo minuto, e e provavel que continue assim. A melhor estrategia e aguardar anuncios oficiais, que trarao clareza sobre o hardware, jogos e preco. Se voce ja tem um Switch OLED, a decisao e ainda mais delicada, pois a diferenca para o modelo base e menor e o valor de revenda e maior, como ja abordamos em [Switch 2: vale para quem ja tem Switch OLED?](https://blog.dougdesign.com.br/switch-2-vale-para-quem-ja-tem-switch-oled/).
+Não basta comparar o preço de etiqueta dos consoles. Se você já tem o Switch 1, calcule o quanto realmente sairá do seu bolso:
 
-## Leia tambem
+**Custo da troca = preço final do Switch 2 + acessórios necessários + jogos que deseja comprar − valor líquido da venda do Switch antigo.**
 
-- [Nintendo Virtual Game Cards no Switch 2: como funciona emprestar jogos digitais](https://blog.dougdesign.com.br/nintendo-virtual-game-cards-switch-2-como-funciona-emprestar-jogos-digitais/)
+Use as ofertas que você encontra, incluindo frete e juros, se houver. Só conte com o dinheiro da revenda depois de obter uma proposta plausível. Um cartão microSD Express, uma forma de carregar seus Joy-Con antigos ou um jogo exclusivo que motivou a troca podem fazer diferença no valor final. Se o armazenamento interno é suficiente, não há motivo para incluir um cartão adicional por obrigação.
 
-- [Switch 2: vale para quem ja tem Switch OLED?](https://blog.dougdesign.com.br/switch-2-vale-para-quem-ja-tem-switch-oled/)
+O nosso guia de [preço e especificações do Switch 2](/nintendo-switch-2-preco-especificacoes-lancamento/) traz o contexto de mercado verificado na data daquela revisão; confirme as condições atuais na loja. Não levantamos valores de varejo nesta atualização.
 
-- [Nintendo Switch 2: jogos, recursos e duvidas para o Brasil](https://blog.dougdesign.com.br/nintendo-switch-2-jogos-recursos-duvidas-brasil/)
+## Para quem vale o upgrade?
 
-## Fonte
+- **Troque** se pretende jogar títulos exclusivos do Switch 2, se a tela do modelo original incomoda ou se os 32 GB internos limitam seu uso e o custo da troca cabe no orçamento.
+- **Espere** se os títulos que você deseja jogar continuam disponíveis no Switch 1 e a diferença de preço compromete a compra dos próprios jogos.
+- **Mantenha os dois por um período**, caso seja possível, quando você ainda precisa confirmar a compatibilidade da biblioteca, os acessórios ou a transferência do progresso.
 
-- Digital Foundry: [https://www.digitalfoundry.net](https://www.digitalfoundry.net)
+O Switch 2 oferece recursos que o Switch original não tem, mas eles só justificam o investimento quando resolvem algo importante para quem joga. A compra mais interessante é a que entrega mais jogos e conforto sem obrigar você a sacrificar o próprio orçamento.
