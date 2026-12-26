@@ -1,9 +1,9 @@
 ---
 title: "PS Plus ou Game Pass: qual vale mais? Preços em reais (2026)"
-meta_description: "PS Plus ou Game Pass? Compare os preços em reais conferidos em 02/10/2026, o que cada plano inclui e o custo de 12 meses para escolher o que vale mais."
-description: "Compare PS Plus Essential, Extra e Deluxe com Game Pass Essential, Premium, Ultimate e PC pelos preços oficiais em reais, conferidos em 02/10/2026."
+meta_description: "PS Plus ou Game Pass: compare planos, catálogos, estreias e custo de 12 meses com preços em reais datados. Saiba qual faz sentido para seu console ou PC."
+description: "Compare PS Plus Essential, Extra e Deluxe com Game Pass Essential, Premium, Ultimate e PC. Preços do Xbox conferidos em 26/12 e os do PS Plus em 02/10/2026."
 pubDate: 2026-04-28T01:04:02
-updatedDate: 2026-10-02T12:00:00-03:00
+updatedDate: 2026-12-26T18:57:34-03:00
 author: Zeca Games
 category: Games
 image: ../../assets/images/posts/ps-plus-vs-xbox-game-pass-2026-qual-assinatura-vale-mais.jpg
@@ -18,17 +18,16 @@ featured_image:
 keyword_principal: PS Plus vs Xbox Game Pass
 content_type: comparativo
 cluster: assinaturas
-assunto: PS Plus e Xbox Game Pass no Brasil, com preços e planos de 02/10/2026
+assunto: PS Plus e Xbox Game Pass no Brasil, por preço datado, catálogo e plataforma
 intencao_busca: comparar PS Plus e Xbox Game Pass por preço, catálogo e lançamentos para escolher uma assinatura
 decisao_do_leitor: escolher o serviço que cabe no console, no perfil de jogo e no orçamento
-fato_novo: "Preços e planos conferidos nas páginas oficiais do Xbox Brasil e do PlayStation Brasil em 02/10/2026. O Game Pass agora aparece como Essential, Premium, Ultimate e PC. A versão anterior citava um plano e jogos sem fonte."
+fato_novo: "Preços do Game Pass reconferidos na loja brasileira em 26/12/2026; corrigidas as diferenças entre os planos de PC e console e a recomendação do PS Plus."
 canonical_role: pilar
 internal_links:
   to:
     - /assinar-ou-comprar-jogos/
     - /xbox-game-pass-starter-o-plano-barato-existe-analise-do-que-nao-foi-confirmado/
     - /vale-a-pena-assinar-xbox-game-pass-2026/
-    - /gta-vi-preco-80-dolares-rumor/
   from_needed: []
 quality_notes:
   below_word_target_reason: null
@@ -38,26 +37,33 @@ canibalizacao:
 fontes_oficiais:
   - https://www.xbox.com/pt-BR/xbox-game-pass
   - https://www.playstation.com/pt-br/ps-plus/
+  - https://www.xbox.com/pt-BR/cloud-gaming
+  - https://www.xbox.com/pt-BR/games/store/game-pass-essential/CFQ7TTC0K5DJ
+  - https://www.xbox.com/pt-BR/games/store/game-pass-premium/CFQ7TTC0P85B
+  - https://www.xbox.com/pt-BR/games/store/game-pass-ultimate/CFQ7TTC0KHS0
+  - https://www.xbox.com/pt-BR/games/store/pc-game-pass/CFQ7TTC0KGQ8
 ---
 
-**Se você quer jogar lançamentos da Microsoft no primeiro dia, o Game Pass Ultimate (R$ 76,90 por mês) é a única opção que entrega isso. Se quer o menor custo por ano e já joga no PlayStation, o PS Plus Extra anual (R$ 592,90) sai bem mais barato que 12 meses de Ultimate (R$ 922,80).** A escolha final depende do console que você tem e dos jogos que quer jogar.
+**No Xbox, o Ultimate é o plano para quem quer jogar lançamentos selecionados no dia da estreia. Se você só joga no computador, o PC Game Pass também inclui estreias selecionadas e custa menos. No PlayStation, o Essential é o plano mais barato; o Extra é a opção de entrada se você quer o catálogo de jogos.** A melhor assinatura é a que atende ao seu jeito de jogar, não necessariamente a mais completa.
 
-> **Nota de correção — 02/10/2026:** a versão anterior listava jogos e datas de lançamento sem fonte, citava um reajuste do PS Plus em maio sem link oficial e comparava planos do Game Pass que mudaram de nome. Essas partes foram removidas. Os preços abaixo foram lidos nas páginas oficiais em 02/10/2026.
+> **Nota de correção — 02/10/2026:** a versão anterior listava jogos e datas de lançamento sem fonte, citava um reajuste do PS Plus em maio sem link oficial e comparava planos do Game Pass que mudaram de nome. Essas partes foram removidas. Os preços foram lidos nas páginas oficiais em 02/10/2026.
+
+> **Atualização em 26/12/2026:** corrigimos a recomendação dos planos PC Game Pass e PS Plus Essential e esclarecemos como funcionam as horas de jogo na nuvem. Os preços do Game Pass foram reconferidos na loja brasileira; a tabela do PlayStation mantém os valores de outubro, que não conseguimos reconfirmar integralmente.
 
 ## Preços oficiais em reais
 
-**Xbox Game Pass** — [página oficial no Brasil](https://www.xbox.com/pt-BR/xbox-game-pass):
+**Xbox Game Pass** — [página oficial no Brasil](https://www.xbox.com/pt-BR/xbox-game-pass), preços de 26/12/2026:
 
 | Plano | Preço por mês | Jogos na biblioteca | Lançamentos |
 | --- | --- | --- | --- |
-| Essential | R$ 43,90 | mais de 50 | não inclui |
-| Premium | R$ 59,90 | mais de 200 | jogos publicados pela Xbox entram em até 1 ano após o lançamento |
-| Ultimate | R$ 76,90 | mais de 400 | novos jogos no primeiro dia; inclui EA Play, Clube Fortnite e Ubisoft+ Classics |
-| Somente PC | R$ 59,99 | mais de 300 (PC) | novos jogos no primeiro dia; inclui EA Play |
+| [Essential](https://www.xbox.com/pt-BR/games/store/game-pass-essential/CFQ7TTC0K5DJ) | R$ 43,90 | mais de 50 | sem estreias no primeiro dia |
+| [Premium](https://www.xbox.com/pt-BR/games/store/game-pass-premium/CFQ7TTC0P85B) | R$ 59,90 | mais de 200 | jogos selecionados publicados pela Xbox chegam em até um ano |
+| [Ultimate](https://www.xbox.com/pt-BR/games/store/game-pass-ultimate/CFQ7TTC0KHS0) | R$ 76,90 | mais de 400 | estreias selecionadas; inclui EA Play, Clube Fortnite e Ubisoft+ Classics |
+| [PC Game Pass](https://www.xbox.com/pt-BR/games/store/pc-game-pass/CFQ7TTC0KGQ8) | R$ 59,99 | mais de 300 (PC) | estreias selecionadas; inclui EA Play |
 
 Na própria página, a Microsoft informa que os jogos do primeiro dia são "selecionados" e **não incluem Call of Duty**. A página só mostra preço mensal; não localizamos plano anual para o Game Pass.
 
-**PlayStation Plus** — [página oficial no Brasil](https://www.playstation.com/pt-br/ps-plus/):
+**PlayStation Plus** — [página oficial no Brasil](https://www.playstation.com/pt-br/ps-plus/), valores históricos de 02/10/2026:
 
 | Plano | 1 mês | 3 meses | 12 meses |
 | --- | --- | --- | --- |
@@ -65,22 +71,24 @@ Na própria página, a Microsoft informa que os jogos do primeiro dia são "sele
 | Extra | R$ 74,90 | R$ 209,90 | R$ 592,90 |
 | Deluxe | R$ 86,90 | R$ 249,90 | R$ 691,90 |
 
-A Sony destaca 33% de desconto no plano de 12 meses do Deluxe em relação a pagar mês a mês. Preços e planos mudam: confira nas lojas antes de assinar.
+Os valores acima são uma referência da consulta de outubro, não uma nova cotação. Confira o preço de renovação na PlayStation Store antes de assinar.
 
 ## O que cada plano inclui
 
 - **PS Plus Essential:** jogos mensais, multijogador online, descontos, armazenamento de saves na nuvem e Share Play.
 - **PS Plus Extra:** tudo do Essential, mais o catálogo de jogos e o Ubisoft+ Classics, que a Sony avalia em R$ 26,90 por mês.
 - **PS Plus Deluxe:** tudo do Extra, mais catálogo de clássicos e avaliações de jogos (trials).
-- **Game Pass Essential, Premium e Ultimate:** incluem multijogador online no console. Os três têm jogo em nuvem, com limite mensal de 5, 10 e 15 horas, respectivamente. O PC Game Pass não inclui nuvem nem console.
+- **Game Pass Essential, Premium e Ultimate:** dão acesso ao multijogador online no console e incluem, respectivamente, 5, 10 e 15 horas mensais de jogo na nuvem. Depois de usar essas horas, a Microsoft descreve [opções de compra de horas adicionais e streaming com anúncios](https://www.xbox.com/pt-BR/cloud-gaming), quando disponíveis. O PC Game Pass não inclui esse benefício de nuvem nem catálogo de console.
 
 ## A conta anual
 
 | Serviço | Custo em 12 meses | Observação |
 | --- | --- | --- |
-| PS Plus Extra (plano anual) | R$ 592,90 | pagamento único |
-| PS Plus Extra (mês a mês) | R$ 898,80 | 12 × R$ 74,90 |
-| PS Plus Deluxe (plano anual) | R$ 691,90 | pagamento único |
+| PS Plus Essential (plano anual) | R$ 359,90 | referência de outubro, pagamento único |
+| PS Plus Extra (plano anual) | R$ 592,90 | referência de outubro, pagamento único |
+| PS Plus Extra (mês a mês) | R$ 898,80 | 12 × R$ 74,90, referência de outubro |
+| PS Plus Deluxe (plano anual) | R$ 691,90 | referência de outubro, pagamento único |
+| Game Pass Essential | R$ 526,80 | 12 × R$ 43,90 |
 | Game Pass Premium | R$ 718,80 | 12 × R$ 59,90 |
 | Game Pass Ultimate | R$ 922,80 | 12 × R$ 76,90 |
 | Game Pass PC | R$ 719,88 | 12 × R$ 59,99 |
@@ -91,8 +99,9 @@ Os totais mensais multiplicam o preço de cada plano por 12. Não incluem promo�
 
 | Seu perfil | O que faz sentido |
 | --- | --- |
-| Joga no Xbox ou no PC e quer lançamentos da Microsoft no primeiro dia | Game Pass Ultimate (console e PC) ou Game Pass para PC (só computador) |
-| Joga no PlayStation e quer o menor custo por ano | PS Plus Extra anual |
+| Joga no Xbox ou PC e quer estreias selecionadas | Game Pass Ultimate (console e PC) ou Game Pass para PC (só computador) |
+| Joga no PlayStation e quer o menor custo por ano | PS Plus Essential anual |
+| Joga no PlayStation e quer o catálogo de jogos | PS Plus Extra anual |
 | Gosta de jogos antigos do PlayStation e de experimentar antes de comprar | PS Plus Deluxe |
 | Só precisa de multijogador online | PS Plus Essential ou Game Pass Essential, conforme o console |
 | Joga poucos jogos por ano | Comprar avulso pode custar menos que 12 meses de assinatura |
@@ -101,7 +110,7 @@ O console decide muito da escolha: o PS Plus só existe para PlayStation, e o Ga
 
 ## Vale mais que comprar o jogo?
 
-Compare a assinatura com o que você compraria. Um lançamento grande já passa de R$ 400: [GTA 6 custa R$ 449,90 na edição Standard](https://blog.dougdesign.com.br/gta-vi-preco-80-dolares-rumor/), por exemplo, vendido nas lojas (a Rockstar não listou o jogo em nenhuma assinatura). Se o catálogo do plano tem 3 ou 4 jogos que você jogaria de qualquer jeito, a assinatura se paga rápido. Se você só joga um lançamento por ano, o jogo avulso pode sair mais barato.
+Compare a assinatura com o que você compraria. Se três jogos que você realmente pretende jogar custassem R$ 250 cada, seriam R$ 750 em compras: uma assinatura que inclua os três pelo ano inteiro poderia sair mais barata. Mas, se você só pretende jogar um título, comprar avulso pode compensar. Ao comprar um jogo, você normalmente mantém a licença sem depender do catálogo da assinatura.
 
 Para fazer essa conta com seus jogos, use o guia [assinar ou comprar jogos: como decidir](https://blog.dougdesign.com.br/assinar-ou-comprar-jogos/). Para o Xbox em particular, veja [vale a pena assinar o Game Pass em 2026](https://blog.dougdesign.com.br/vale-a-pena-assinar-xbox-game-pass-2026/) e a [análise do plano Starter](https://blog.dougdesign.com.br/xbox-game-pass-starter-o-plano-barato-existe-analise-do-que-nao-foi-confirmado/).
 
@@ -114,5 +123,5 @@ Para fazer essa conta com seus jogos, use o guia [assinar ou comprar jogos: como
 
 ## Fontes
 
-- [Xbox Game Pass — Xbox Brasil](https://www.xbox.com/pt-BR/xbox-game-pass), consultada em 02/10/2026
-- [PlayStation Plus — PlayStation Brasil](https://www.playstation.com/pt-br/ps-plus/), consultada em 02/10/2026
+- [Planos do Game Pass](https://www.xbox.com/pt-BR/xbox-game-pass), [Cloud Gaming](https://www.xbox.com/pt-BR/cloud-gaming) e páginas de cada plano na tabela do Xbox, consultadas em 26/12/2026.
+- [PlayStation Plus — PlayStation Brasil](https://www.playstation.com/pt-br/ps-plus/), benefícios conferidos em 26/12/2026; preços da consulta de 02/10/2026.
