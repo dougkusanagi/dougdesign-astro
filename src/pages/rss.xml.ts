@@ -1,5 +1,5 @@
 import rss from '@astrojs/rss';
-import { getPostUrl, getPublishedPosts } from '../lib/blog';
+import { getMetaDescription, getPostUrl, getPublishedPosts } from '../lib/blog';
 import { SITE_ORIGIN } from '../lib/site';
 
 export async function GET(context: any) {
@@ -12,7 +12,7 @@ export async function GET(context: any) {
     items: sortedPosts.map((post) => ({
       title: post.data.title,
       pubDate: post.data.pubDate,
-      description: post.data.meta_description || post.data.description || '',
+      description: getMetaDescription(post),
       link: getPostUrl(post),
     })),
     customData: `<language>pt-br</language>`,

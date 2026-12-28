@@ -1,8 +1,7 @@
-import { getCollection } from 'astro:content';
-import { getPostSlug } from '../lib/blog';
+import { getPostSlug, getPublishedPosts } from '../lib/blog';
 
 export async function GET() {
-  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  const posts = await getPublishedPosts();
   const searchIndex = posts.map(post => ({
     title: post.data.title,
     slug: getPostSlug(post),
