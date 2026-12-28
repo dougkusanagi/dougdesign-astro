@@ -45,7 +45,8 @@ export function getPostUrl(post: BlogEntry): string {
 }
 
 export async function getPublishedPosts(): Promise<BlogEntry[]> {
-  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  const now = Date.now();
+  const posts = await getCollection('blog', ({ data }) => !data.draft && data.pubDate.getTime() <= now);
   return posts.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 }
 

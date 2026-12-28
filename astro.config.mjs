@@ -42,7 +42,10 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Posts com noindex ficam fora do mapa de lastmod e, por isso, fora do sitemap.
-      filter: (page) => !postSlugs.has(new URL(page).pathname) || sitemapLastmod.has(new URL(page).pathname),
+      filter: (page) => {
+        const { pathname } = new URL(page);
+        return pathname !== "/docs/components/" && (!postSlugs.has(pathname) || sitemapLastmod.has(pathname));
+      },
       // lastmod ajuda o Google a priorizar o rastreamento de posts novos e revisados.
       serialize(item) {
         const lastmod = sitemapLastmod.get(new URL(item.url).pathname);

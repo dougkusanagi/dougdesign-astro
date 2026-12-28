@@ -47,12 +47,13 @@ const itemListSchema = {
   })),
 };
 
-const title = page.currentPage === 1 ? `Categoria: ${categoryName} - Doug Design` : `Categoria: ${categoryName} - Página ${page.currentPage} - Doug Design`;
+const suffix = page.currentPage > 1 ? ` — Página ${page.currentPage}` : "";
+const title = `${label}: guias e notícias${suffix}`;
 ---
 
 <Layout
   title={title}
-  description={`Confira todos os artigos publicados sob a categoria ${categoryName}.`}
+  description={`${label}${suffix}. ${meta?.blurb ?? "Veja os artigos desta categoria."} Nesta página: ${page.data[0].data.title}`}
   category={categoryName}
   prevUrl={page.url.prev}
   nextUrl={page.url.next}

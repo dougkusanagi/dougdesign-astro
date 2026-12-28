@@ -1,3 +1,9 @@
+# Blog Doug Design
+
+O [blog](https://blog.dougdesign.com.br/) publica guias e notícias em português. Rode `bun install --frozen-lockfile` na raiz e em `tools/dougseo-cli`. Na raiz, use `bun run dev` para desenvolvimento, `bun run test:unit` e `bun run dougseo audit` para validar e `bun run build` para gerar o site. Rode `bun run typecheck` em `tools/dougseo-cli`.
+
+Artigos com data futura entram no site, na busca e no RSS no primeiro build após a publicação, desde que não sejam rascunhos. Artigos com `noindex` continuam acessíveis e ficam fora do sitemap.
+
 # Astro Starter Kit: Basics
 
 ```sh
