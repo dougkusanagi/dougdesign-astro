@@ -13,3 +13,10 @@ Consultar dados finais da propriedade do blog, sem somar o portfólio. Separar t
 - [x] Revisar [LM Studio](https://blog.dougdesign.com.br/lm-studio-como-configurar-ia-offline-pc/). Hipótese de que instruções para pouca memória e uma prova sem conexão atendam melhor à busca. Resultado inicial de uma impressão por página em 28 dias, zero cliques e rastreada sem indexação. Não houve benchmark.
 - [ ] Confirmar publicação e nova leitura do Google. Se publicada em 29/12, fechar janelas em 12/01 e 26/01/2027 e aguardar dados finais. Comparar com [React Native](https://blog.dougdesign.com.br/react-native-bridgeless-mode-nova-arquitetura/) e [WASI](https://blog.dougdesign.com.br/impacto-wasi-webassembly-edge-computing/), guias técnicos antigos com uma impressão cada e zero cliques. Temas diferentes limitam a comparação. Excluir controles editados no intervalo.
 - [ ] Em 05/01, estudar outro tema e verificar se o Google voltou à URL. Não há padrão validado.
+
+## 30/12/2026 — acompanhamento
+
+- [x] Confirmar a publicação do guia de LM Studio em 29/12 e o registro da revisão no sitemap. O último rastreamento ainda antecede o novo texto.
+- [x] Medir até 28/12. Zero cliques e zero URLs com cliques em 7 e 28 dias. O corte é anterior ao experimento. Não contar esta leitura diária como outra semana.
+- [ ] Reinspecionar a home após a leitura do sitemap de 30/12 às 16h52. O estado passou a desconhecido, apesar do acesso público permitido. Registrar a data do primeiro rastreamento quando disponível.
+- Manter os controles e as avaliações em 12 e 26/01. Próxima pesquisa de concorrentes em 05/01. [Registro e limites](../../editorial/historico/2026-12.md).
