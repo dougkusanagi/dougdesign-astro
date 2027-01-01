@@ -12,7 +12,7 @@ slug: joy-cons-magneticos-do-nintendo-switch-2-como-funciona-a-nova-patente-da-n
 scheduled: false
 updatedDate: 2027-01-01T16:24:08-03:00
 featured_image:
-  prompt: ""
+  prompt: "Capa herdada do acervo importado para Astro; prompt original não documentado. Reutilizada sem alteração nesta revisão."
   alt: "Capa do guia dos controles Joy-Con 2 e seu encaixe magnético"
   generated_path: src/assets/images/posts/joy-cons-magneticos-do-nintendo-switch-2-como-funciona-a-nova-patente-da-nintendo.jpg
 keyword_principal: "Joy-Con 2 magnéticos"
@@ -25,8 +25,8 @@ fato_novo: "O Switch 2 já comercializado usa encaixe magnético; a Nintendo doc
 canonical_role: apoio
 internal_links:
   to:
-    - nintendo-switch-2-jogos-recursos-duvidas-brasil
-    - switch-2-vs-switch-1-vale-o-upgrade-em-maio
+    - /nintendo-switch-2-jogos-recursos-duvidas-brasil/
+    - /switch-2-vs-switch-1-vale-o-upgrade-em-maio/
   from_needed: []
 quality_notes:
   below_word_target_reason: "Guia de uma dúvida específica, sem estimativas de desgaste ou testes não realizados."
