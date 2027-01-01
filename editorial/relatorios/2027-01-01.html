@@ -1,0 +1,102 @@
+<!doctype html>
+<!--
+  MODELO do relatório diário. Não edite este arquivo para uma rodada:
+  copie para editorial/relatorios/AAAA-MM-DD.html e troque cada campo.
+  Seções fixas, nesta ordem: cabeçalho, placar, o que foi feito, ações, efeito, posts novos, pendências, estado.
+  Números vêm das fontes verificadas; nada inventado. Classes de variação: .up (melhora), .down (piora), .flat.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatório Doug Design</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1b;--muted:#6b6b66;--line:#e4e4df;--accent:#2f5bd3;--up:#1f8a4c;--down:#c2412d;--chip:#eef1fb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--card:#1e1e1c;--fg:#ececea;--muted:#a3a39d;--line:#33332f;--accent:#7d9cf0;--up:#4cc283;--down:#ef7a63;--chip:#252a3a}}
+:root[data-theme="dark"]{--bg:#141413;--card:#1e1e1c;--fg:#ececea;--muted:#a3a39d;--line:#33332f;--accent:#7d9cf0;--up:#4cc283;--down:#ef7a63;--chip:#252a3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:880px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.1rem;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-size:.82rem}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+code{font-size:.82rem;word-break:break-all}
+.chip{display:inline-block;background:var(--chip);color:var(--accent);border-radius:99px;padding:1px 9px;font-size:.8rem;font-weight:600}
+ul{margin:6px 0;padding-left:20px}
+a{color:var(--accent)}
+footer{color:var(--muted);font-size:.8rem;margin-top:30px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Relatório diário · 01/01/2027</h1>
+  <p class="sub">blog.dougdesign.com.br · Search Console com dados finais até 30/12/2026 · janela de 28 dias contra os 28 anteriores</p>
+</header>
+
+<section class="kpis" aria-label="Placar">
+  <div class="kpi"><span>Cliques (28 d)</span><b>0</b><span class="flat">Sem comparação vs n/d</span></div>
+  <div class="kpi"><span>Cliques (7 d)</span><b>0</b><span class="flat">7 d antes: 0</span></div>
+  <div class="kpi"><span>Impressões</span><b>3</b><span class="flat">7 dias: 0; 7 anteriores: 1</span></div>
+  <div class="kpi"><span>CTR</span><b>0%</b><span class="flat">antes n/d</span></div>
+  <div class="kpi"><span>Posição média</span><b>19</b><span class="flat">antes n/d</span></div>
+  <div class="kpi"><span>Sessões GA4 (orgânicas)</span><b>n/d</b><span class="flat">n/d orgânicas</span></div>
+</section>
+
+<h2>O que foi feito</h2>
+<div class="card">
+  <p><span class="chip">1 ações de URL</span> <span class="chip">0 posts novos</span></p>
+  <p>O Google já rastreou a home após o pedido de 30/12, mas ainda não a indexou. A cobertura caiu de 74 para 72 páginas de 542 no snapshot de 27/12. A inspeção histórica não mostrou pane do blog coincidente com a queda de novembro: 98,49% dos pedidos no período exportado retornaram 200. O host antigo sem www teve 22,34% de 404, incluindo imagens e feeds antigos; nenhum dos 189 URLs da amostra apareceu nas 73 linhas de tráfego atual daquele host.</p>
+</div>
+
+<h2>Ações da rodada</h2>
+<div class="card wrap">
+  <table>
+    <thead><tr><th>URL</th><th>Ação</th><th>Evidência</th><th>Esperado</th></tr></thead>
+    <tbody>
+      <!-- uma linha por ação; sem ações, uma linha "Nenhuma" com o motivo -->
+      <tr><td><a href="https://blog.dougdesign.com.br/joy-cons-magneticos-do-nintendo-switch-2-como-funciona-a-nova-patente-da-nintendo/">Joy-Con 2</a></td><td>Corrigir encaixe, recarga e compatibilidade.</td><td>1 clique/116 impressões no endereço antigo; fontes oficiais Nintendo.</td><td>Resposta útil sem afirmações não comprovadas; medir indexação e cliques.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Efeito de mudanças anteriores</h2>
+<div class="card wrap">
+  <table>
+    <thead><tr><th>URL</th><th>Mudança</th><th>Cliques antes→depois</th><th>Impressões</th><th>Leitura</th></tr></thead>
+    <tbody><tr><td>Home</td><td>Solicitação de indexação 30/12</td><td>n/d</td><td>n/d</td><td>Rastreada em 30/12 às 23:04 UTC, ainda não indexada.</td></tr><tr><td>PS Plus clássicos</td><td>Revisão + pedido 30/12</td><td>1 no endereço antigo (03–30/12)</td><td>213 no antigo</td><td>Rastreado novamente em 30/12, ainda não indexado.</td></tr><tr><td>LM Studio</td><td>Revisão 29/12</td><td>0 → pendente</td><td>1 por URL</td><td>Último rastreamento anterior à mudança; medir 12 e 26/01 após dados finais.</td></tr><tr><td>Dragon’s Dogma 2</td><td>Correção 30/12</td><td>n/d</td><td>n/d</td><td>Rastreado 31/12, ainda não indexado.</td></tr></tbody>
+  </table>
+</div>
+
+<h2>Posts novos e indexação</h2>
+<div class="card wrap">
+  <table>
+    <thead><tr><th>URL</th><th>Publicado</th><th>Impressões</th><th>Cliques</th><th>Índice</th></tr></thead>
+    <tbody><tr><td colspan="5">Nenhum artigo novo.</td></tr></tbody>
+  </table>
+</div>
+
+<h2>Pendências e decisões do dono</h2>
+<div class="card"><ul><li>Consolidação incompleta: quatro endereços antigos somam 10 cliques e 2.488 impressões em 03–30/12; não somar aos indicadores do blog.</li><li>Revisar apenas URLs antigas com equivalente real e demanda. Não fazer redirect em massa.</li><li>Na próxima rodada, verificar a tomada de decisão da indexação. Sem repetir pedidos ou atribuir recuperação ao rastreamento.</li></ul></div>
+
+<h2>Estado</h2>
+<div class="card"><ul>
+  <li>PR: Revisão Joy-Con 2 (branch editorial) · merge: a confirmar após CI</li>
+  <li>Deploy: pendente de validação</li>
+  <li>Sitemap: última leitura 30/12, sem erro; não reenviado nesta rodada</li>
+  <li>Receita AdSense: não atualizado; 02–29/12: 277 visualizações, US$ 0,02, RPM US$ 0,05</li>
+</ul></div>
+
+<footer>Gerado pela rodada automática em 01/01/2027 às 16h (America/Sao_Paulo). Fontes: Search Console via Windsor e exportações nativas; brief local indisponível. Poucos cliques não provam causa.</footer>
+</main>
+</body>
+</html>
