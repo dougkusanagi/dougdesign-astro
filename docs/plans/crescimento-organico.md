@@ -18,5 +18,12 @@ Consultar dados finais da propriedade do blog, sem somar o portfólio. Separar t
 
 - [x] Confirmar a publicação do guia de LM Studio em 29/12 e o registro da revisão no sitemap. O último rastreamento ainda antecede o novo texto.
 - [x] Medir até 28/12. Zero cliques e zero URLs com cliques em 7 e 28 dias. O corte é anterior ao experimento. Não contar esta leitura diária como outra semana.
-- [ ] Reinspecionar a home após a leitura do sitemap de 30/12 às 16h52. O estado passou a desconhecido, apesar do acesso público permitido. Registrar a data do primeiro rastreamento quando disponível.
+- [x] Reinspecionar a home após a leitura do sitemap de 30/12 às 16h52. O estado passou a desconhecido, apesar do acesso público permitido. Registrar a data do primeiro rastreamento quando disponível.
 - Manter os controles e as avaliações em 12 e 26/01. Próxima pesquisa de concorrentes em 05/01. [Registro e limites](../../editorial/historico/2026-12.md).
+
+## 01/01/2027 — migração e rastreamento
+
+- A home foi rastreada em 30/12 às 20h04 de Brasília e continua fora do índice. LM Studio ainda tem rastreamento de 11/12 UTC. Nenhum pedido repetido.
+- Hipótese de perda por redirecionamento quebrado. Em 01/01, os seis endereços com mais impressões entre os que receberam cliques em cada propriedade antiga passaram em 12 de 12 testes de redirecionamento, resposta e canônica. A amostra não explica a atribuição aos hosts antigos nem descarta erros em outras rotas. [Histórico](../../editorial/historico/2027-01.md).
+- Em 05/01, verificar indexação dos destinos com maior demanda e aprofundar a comparação semanal. Em 15 e 29/01, comparar a atribuição nas mesmas 12 URLs com a linha de base, mantendo as propriedades separadas. Sem intervenção nas rotas.
+- LM Studio, React Native e WASI continuam com uma impressão por página e zero cliques cada em 03–30/12. Preservar leituras em 12 e 26/01 com dados finais. A sequência semanal da meta permanece em zero.
